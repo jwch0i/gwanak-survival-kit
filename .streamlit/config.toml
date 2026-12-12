@@ -1,0 +1,10 @@
+# 관악 생존 키트 테마 (남색 포인트 + 밝은 배경)
+[theme]
+base = "light"
+primaryColor = "#1F3C88"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5FB"
+textColor = "#1A1F36"
+
+[client]
+toolbarMode = "minimal"   # 오른쪽 위 개발자 메뉴 최소화

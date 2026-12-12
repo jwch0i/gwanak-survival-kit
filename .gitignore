@@ -1,0 +1,17 @@
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# 좌표 수집 과정에서 생긴 중간 파일 (앱 실행에는 필요 없음)
+kakao_cache.json
+osm_cache.json
+buildings_draft.csv
+
+# 개인 정보가 들어가는 제출용 보고서 (eTL에만 제출)
+EC_final_2026_2.ipynb
+*_보고서*.ipynb
+*_관악생존키트.ipynb
+
+# API 키 등 비밀 값
+.env
+.streamlit/secrets.toml
